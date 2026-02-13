@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter', sans-serif;
+    background:#f4f1ec;
+    color:#2f2f2f;
+}
+
+/* HERO */
+.hero{
+    background:#e6dfd5;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-family:'Playfair Display', serif;
+    font-size:48px;
+    letter-spacing:1px;
+}
+
+.hero p{
+    margin-top:10px;
+    font-size:18px;
+    opacity:0.8;
+}
+
+/* QUOTE SECTION */
+.quote-section{
+    background:#ffffff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:50px;
+    padding:80px 10%;
+    flex-wrap:wrap;
+}
+
+.quote{
+    max-width:500px;
+    font-size:22px;
+    line-height:1.6;
+    font-family:'Playfair Display', serif;
+}
+
+.quote span{
+    display:block;
+    margin-top:20px;
+    font-size:16px;
+    font-family:'Inter', sans-serif;
+    opacity:0.7;
+}
+
+.quote-img img{
+    width:300px;
+    border-radius:10px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* BIOGRAPHY */
+.bio{
+    background:#eae5dc;
+    padding:80px 15%;
+}
+
+.bio h2{
+    font-family:'Playfair Display', serif;
+    font-size:36px;
+    margin-bottom:30px;
+    text-align:center;
+}
+
+.bio p{
+    font-size:16px;
+    line-height:1.9;
+    margin-bottom:20px;
+    text-align:justify;
+}
+
+/* FOOTER */
+footer{
+    background:#d6cfc4;
+    text-align:center;
+    padding:20px;
+    font-size:14px;
+    opacity:0.8;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .hero h1{
+        font-size:36px;
+    }
+    .quote{
+        font-size:20px;
+    }
+    .bio{
+        padding:60px 8%;
+    }
+}
